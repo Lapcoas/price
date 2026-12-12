@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>@mathmaticaler | Прайс-лист</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="floor" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header class="top">
+    <span>@mathmaticaler | Прайс-лист</span>
+    <button class="pill" id="theme">Светлая тема</button>
+  </header>
+
+  <section class="hero">
+    <div class="scene" aria-hidden="true">
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="cube">
+        <div class="face f1">∑</div>
+        <div class="face f2">π</div>
+        <div class="face f3">∞</div>
+        <div class="face f4">√</div>
+        <div class="face f5">∫</div>
+        <div class="face f6">Δ</div>
+      </div>
+    </div>
+    <h1>@mathmaticaler</h1>
+    <p>Помощь, защита, обучение и разработка</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat tilt"><b>100%</b><small>Гарантия</small></div>
+    <div class="stat tilt"><b>24/7</b><small>Поддержка</small></div>
+    <div class="stat tilt"><b>free</b><small>Первый совет</small></div>
+  </section>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab on" data-c="all">Все</button>
+    <button class="tab" data-c="help">Помощь</button>
+    <button class="tab" data-c="safe">Защита</button>
+    <button class="tab" data-c="learn">Обучение</button>
+    <button class="tab" data-c="make">Создание</button>
+  </nav>
+
+  <main class="grid" id="cards"></main>
+
+  <section class="pay">
+    <p>Оплата: карта / СБП / NFT / Звёзды</p>
+    <a class="btn pri" href="https://t.me/mathmaticaler" target="_blank" rel="noopener">Купить / Связь в ЛС @mathmaticaler</a>
+    <button class="btn sec" id="open">Посмотреть отзывы</button>
+  </section>
+</div>
+
+<div class="modal" id="modal">
+  <div class="box">
+    <button class="x" id="close" aria-label="Закрыть">✕</button>
+    <h2>Отзывы клиентов</h2>
+    <div class="rev">«Быстро помог вернуть доступ к аккаунту и всё объяснил.»<small>— Клиент (пример отзыва)</small></div>
+    <div class="rev">«Бот сделан аккуратно и в срок, всё работает.»<small>— Заказчик (пример отзыва)</small></div>
+    <div class="rev">«Занятия по математике понятные, оценка выросла.»<small>— Ученик (пример отзыва)</small></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
